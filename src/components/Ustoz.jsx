@@ -2,7 +2,7 @@ import React from 'react'
 
 const Ustoz = () => {
   return (
-    <div>Ustoz</div>
+    <div className='bg-red-600 text-7xl text-center text-white'>Ustoz</div>
   )
 }
 
