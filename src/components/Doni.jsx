@@ -2,7 +2,7 @@ import React from 'react'
 
 const Doni = () => {
   return (
-    <div>Doni</div>
+    <div className='text-yellow-500'>Doni</div>
   )
 }
 
